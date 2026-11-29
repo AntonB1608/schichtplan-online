@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>PayloadType</key><string>Configuration</string>
+  <key>PayloadVersion</key><integer>1</integer>
+  <key>PayloadIdentifier</key><string>local.adultfilter.profile</string>
+  <key>PayloadUUID</key><string>5904870A-B1FF-4607-B865-84BC7357E6CB</string>
+  <key>PayloadDisplayName</key><string>Adult Filter DNS</string>
+  <key>PayloadContent</key>
+  <array>
+    <dict>
+      <key>PayloadType</key><string>com.apple.dnsSettings.managed</string>
+      <key>PayloadVersion</key><integer>1</integer>
+      <key>PayloadIdentifier</key><string>local.adultfilter.dns</string>
+      <key>PayloadUUID</key><string>07C0A913-3B1D-45A3-8D96-FAE1F7D0A1E3</string>
+      <key>PayloadDisplayName</key><string>CleanBrowsing Adult Filter</string>
+      <key>DNSSettings</key>
+      <dict>
+        <key>DNSProtocol</key><string>HTTPS</string>
+        <key>ServerURL</key><string>https://doh.cleanbrowsing.org/doh/adult-filter/</string>
+        <key>ServerAddresses</key>
+        <array><string>185.228.168.10</string><string>185.228.169.11</string></array>
+      </dict>
+    </dict>
+  </array>
+</dict>
+</plist>
